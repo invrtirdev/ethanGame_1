@@ -1,0 +1,28 @@
+# Godot 4 — Project-wide ignores
+.godot/
+.import/
+export_presets.cfg.bak
+*.translation
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (for Jest tests)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Build artifacts
+build/
+dist/
+*.zip
+
+# Visual companion (brainstorming sessions)
+.superpowers/
+
+# Local secrets
+.env
+.env.local
